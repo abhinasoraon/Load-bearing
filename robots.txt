@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://load-bearing.netlify.app/sitemap.xml
