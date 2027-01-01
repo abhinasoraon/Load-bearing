@@ -39,6 +39,10 @@
     background-size:32px 32px;background-position:center top;
     -webkit-mask-image:linear-gradient(to bottom, black 85%, transparent 100%);mask-image:linear-gradient(to bottom, black 85%, transparent 100%);}
   .banner-in{max-width:1100px;margin:0 auto;padding:0 24px;}
+  .banner-in{display:grid;grid-template-columns:1fr;gap:28px;align-items:center;}
+  .banner-gif{margin:0;justify-self:start;width:min(100%,478px);}
+  .banner-gif img{width:100%;height:auto;display:block;border-radius:16px;border:1px solid var(--rule);box-shadow:0 14px 40px rgba(0,0,0,.35);}
+  @media (min-width:1000px){.banner-in{grid-template-columns:1fr 360px;gap:32px;}.banner-gif{width:360px;justify-self:end;}}
   .banner .name{font-family:'Space Grotesk',sans-serif;font-weight:500;font-size:clamp(16px,3.2vw,34px);letter-spacing:.18em;text-transform:uppercase;color:var(--blue);margin:0 0 18px;}
   .banner h1{font-family:'Space Grotesk',sans-serif;font-weight:700;font-size:clamp(52px,13.5vw,148px);line-height:.95;letter-spacing:-.03em;margin:0;color:var(--ink);}
   .banner .tagline{font-family:'Cormorant Garamond',serif;font-style:italic;font-weight:500;font-size:clamp(30px,5vw,60px);line-height:1.1;margin:36px 0 0;max-width:20ch;color:var(--ink);}
@@ -203,10 +207,13 @@
       </header>
       <section class="banner">
         <div class="banner-in">
+         <div class="banner-text">
           <p class="name">Abhinas Kr Oraon</p>
           <h1>LOAD<br>BEARING</h1>
           <p class="tagline">Words kept after the day&#39;s calculations</p>
           <p class="by">A mechanical engineer&#39;s notebook. Poems, journal entries and stray thoughts, kept in the same place the simulations live.</p>
+         </div>
+         <figure class="banner-gif"><img src="/images/hero.gif" alt="Animated illustration of a rider on a motorcycle on a hill road" width="478" height="358"></figure>
         </div>
       </section>
       <div class="scene" aria-hidden="false">
